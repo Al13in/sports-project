@@ -31,3 +31,6 @@
 ## SQL
 
 См. [queries.sql](queries.sql).
+
+## Структура базы данных
+ER-диаграмма и описание таблиц: [DATABASE.md](DATABASE.md).
